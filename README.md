@@ -2,7 +2,7 @@
 
 A simple Android browser with built-in SOCKS5 proxy support. Requires Android 8.0 or later.
 
-**[Download the English version](https://github.com/s5-browser-app/S5Browser/releases/latest/download/S5Browser-English.apk)** · **[下载中文版](https://github.com/s5-browser-app/S5Browser/releases/latest/download/S5Browser.apk)**
+**[Download the English version](https://github.com/s5-browser-app/S5Browser/raw/main/S5Browser-English.apk)** · **[下载中文版](https://github.com/s5-browser-app/S5Browser/raw/main/S5Browser.apk)**
 
 ## Install
 
@@ -19,3 +19,10 @@ A simple Android browser with built-in SOCKS5 proxy support. Requires Android 8.
 4. 看到 **All Done！** 后输入链接，点**前往**。
 
 The two versions share one app ID, so only one can be installed at a time. 中英文两个版本不能同时安装。
+
+Version 1.8. SHA-256:
+
+```
+1182983e4e26680fa9ddaedc1737559057fd39d6b4b9b900db92ceda75621af2  S5Browser-English.apk
+aba47977eee58d18d9b7dd94b29c92f9a700990a29d7c24b6c6eb150ae9369c7  S5Browser.apk
+```
