@@ -20,9 +20,9 @@ A simple Android browser with built-in SOCKS5 proxy support. Requires Android 8.
 
 The two versions share one app ID, so only one can be installed at a time. 中英文两个版本不能同时安装。
 
-Version 1.8. SHA-256:
+Version 1.12. SHA-256:
 
 ```
-1182983e4e26680fa9ddaedc1737559057fd39d6b4b9b900db92ceda75621af2  S5Browser-English.apk
-aba47977eee58d18d9b7dd94b29c92f9a700990a29d7c24b6c6eb150ae9369c7  S5Browser.apk
+4a79cdd3aee010e8fa1bfdb6ee1ec17de9c54fd30adaf871d6818f38a2d44a9c  S5Browser-English.apk
+fb096e3c1d0948b03a45946ec63b35986c28f8abd63f1049eed5f727291f7968  S5Browser.apk
 ```
